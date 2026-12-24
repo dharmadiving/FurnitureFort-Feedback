@@ -1,41 +1,37 @@
-# Furniture Fort · Feedback
+# Furniture Fort 1.1 · Family feedback
 
-Bramble helps families turn loose pillows, removable cushions and light blankets into six open, floor-level forts. The guides are designed for ages seven and up with a grown-up present.
-
-**Adults, help us improve the instructions before final testing.** You can review the screens below without installing anything or taking photos.
+**Take one photo, check the count, then choose a fort.** Bramble matches loose cushions, pillows and light blankets to nine open, floor-level designs. Selecting a design opens the complete guide for a grown-up. There are no pieces to position on screen.
 
 [Review the walkthrough](https://github.com/dharmadiving/FurnitureFort-Feedback/issues/new?template=family.yml) · [Report a problem](https://github.com/dharmadiving/FurnitureFort-Feedback/issues/new?template=issue.yml) · [Suggest an improvement](https://github.com/dharmadiving/FurnitureFort-Feedback/issues/new?template=idea.yml)
 
-## A two-minute walkthrough
+## A two-minute walkthrough for adults
 
-These previews use sample items. No family photos are needed.
+Review these sample screens without installing the app, sharing a photo or building a fort. The sample counts are fictional. They illustrate the flow and do not demonstrate camera accuracy.
 
-| 1 · Meet Bramble | 2 · Choose a plan | 3 · Follow a step |
+| 1 · Start with a photo | 2 · Check the inventory | 3 · Choose a guide |
 | --- | --- | --- |
-| ![Bramble offers Start building and Try a sample room.](welcome.png) | ![A room with two cushions, three pillows and a blanket matches six plans.](choices.png) | ![Foxglove Castle step two highlights the pillow on the left. The entrance is at the bottom.](guide.png) |
-| Which button would you try first? | Can you tell what each plan needs? | Where would you place the next pillow? |
+| ![Bramble offers Take a photo and Choose photo.](welcome.png) | ![The sample room has two cushions, three pillows and one blanket. Otter Cove is one matching idea.](choices.png) | ![Clover Meadow step two shows where the adult puts the cushion and what to ask the child.](guide.png) |
+| An adult can take or choose a photo, or enter counts without using a camera. | Correct any estimates. On compatible iPhones, an on-device model can highlight a matching plan. | The adult handles each piece. A child can point, count or answer Bramble’s questions. |
 
-If you have one minute, tell us which word or picture you would change. For example, “On step two, I thought the arrow pointed to the next pillow. Label it Entrance.”
+### [View the complete Clover Meadow build package](package.png)
 
-## What to review
+The sample uses two removable cushions and one light blanket. Look for the materials list, preparation checks, illustrated steps, child prompts and final exit check. The app offers a printable version without the room photo.
 
-- **Families** — Would the numbered diagrams and Bramble’s hints make sense without extra explanation? What would make the planned $1.99 one-time purchase worthwhile?
-- **Designers and developers** — Review readability, color contrast, navigation and the option to play without a camera. Suggest a concrete test or improvement.
-- **Safety** — Review only the illustrations. No physical testing is requested. The app cannot verify stability or fit. Never recreate an unsafe situation to demonstrate an issue.
+**What would you change?** Tell us if you could spot a wrong count, choose a suitable fort and tell what the adult should do. A specific example helps, such as “I thought the arrow meant move the cushion. Label it Entrance.”
 
-## Keep feedback public-safe
+## Privacy and participation
 
-GitHub issues and comments are public, including your GitHub username. Adults only. Use text and fictional examples. Do not post names, children’s information, photos, contact details, locations, screenshots, logs, device identifiers or files. Never post credentials or security vulnerabilities here.
+Adults only. GitHub issues and comments are public, including your username. Use text and fictional examples. Leave out names, children’s details, photos, contact information, locations, screenshots, logs, credentials, device identifiers and attachments. Do not disclose vulnerabilities in public issues.
 
-This repository contains previews and feedback forms only. There is no download or app source here. Please use issues rather than pull requests.
+This review is for the illustrations and wording only. No physical testing is requested. The app cannot determine stability or fit. The guides are for ages seven and up with continuous adult supervision.
 
 ## Roadmap
 
 | Phase | Status |
 | --- | --- |
-| First build and simulator checks | Complete |
-| Community feedback | Open now |
-| Revisions and supervised device checks | Next |
+| Photo-first workflow and simulator checks | Complete |
+| Family and accessibility feedback | Open now |
+| Physical iPhone, camera, AR and supervised play checks | Pending |
 | Final testing and release review | Pending |
 
-[Browse existing feedback](https://github.com/dharmadiving/FurnitureFort-Feedback/issues) before opening a similar issue.
+[Browse existing feedback](https://github.com/dharmadiving/FurnitureFort-Feedback/issues) before opening a similar issue. This repository contains previews and feedback forms only.
