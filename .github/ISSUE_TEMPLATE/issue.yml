@@ -1,0 +1,33 @@
+name: "Report a problem"
+description: "Describe a usability, accessibility or safety concern without personal details."
+title: "[Report a problem] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Public forum for adults.** Use fictional examples and plain text. Leave out photos, children’s details, names, contact information, files, logs, device IDs and security details. Do not recreate unsafe situations.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before posting
+      options:
+        - label: I am an adult and my public report contains no private details or attachments.
+          required: true
+  - type: input
+    id: answer1
+    attributes:
+      label: "Which screen or step needs attention?"
+    validations:
+      required: true
+  - type: input
+    id: answer2
+    attributes:
+      label: "What did you expect and what happened instead?"
+    validations:
+      required: true
+  - type: input
+    id: answer3
+    attributes:
+      label: "What would make the step clearer or easier to use?"
+    validations:
+      required: false
